@@ -4,6 +4,8 @@ Standard deployment is just to merge `develop` to `master` on this repo:  https:
 
 CircleCI will deploy the code to production
 
+https://app.circleci.com/pipelines/github/topcoder-platform/forums
+
 ### Rollback
 
 Generally speaking, for a standard upgrade / deployment, the rollback can be done in CircleCI, just by selecting and deploying a previous commit.
